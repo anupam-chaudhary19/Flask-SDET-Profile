@@ -64,7 +64,7 @@ static/
 
 Clone the repository
 
-git clone https://github.com/yourusername/sdet-portfolio.git
+git clone https://github.com/anupam-chaudhary19/Flask-SDET-Profile.git
 
 Move into the project folder
 
