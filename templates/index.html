@@ -1,0 +1,94 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section id="about" class="hero">
+
+<img src="{{ url_for('static', filename='profile.jpg') }}" class="profile">
+
+<h1>{{ profile.name }}</h1>
+
+<h2>{{ profile.title }}</h2>
+
+<p>{{ profile.summary }}</p>
+
+<a href="{{ url_for('static', filename='resume.pdf') }}" download>
+<button class="btn">Download Resume</button>
+</a>
+
+</section>
+
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+{% for skill in profile.skills %}
+
+<span class="skill">{{ skill }}</span>
+
+{% endfor %}
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+{% for project in projects %}
+
+<div class="project-card">
+
+<h3>{{ project.title }}</h3>
+
+<p><b>Role:</b> {{ project.role }}</p>
+
+<p><b>Technologies:</b> {{ project.technologies }}</p>
+
+<p>{{ project.description }}</p>
+
+<ul>
+
+{% for item in project.contributions %}
+
+<li>{{ item }}</li>
+
+{% endfor %}
+
+</ul>
+
+</div>
+
+{% endfor %}
+
+</div>
+
+</section>
+
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<form action="/contact" method="POST">
+
+<input type="text" name="name" placeholder="Name" required>
+
+<input type="email" name="email" placeholder="Email" required>
+
+<textarea name="message" placeholder="Message"></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+{% endblock %}

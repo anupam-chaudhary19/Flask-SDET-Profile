@@ -1,0 +1,53 @@
+# Python cache
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual environments
+
+venv/
+env/
+.venv/
+
+# Environment variables
+
+.env
+
+# Flask instance folder
+
+instance/
+
+# Logs
+
+*.log
+
+# IDE files
+
+.vscode/
+.idea/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Python build files
+
+build/
+dist/
+*.egg-info/
+
+# Test cache
+
+.pytest_cache/
+
+# Coverage reports
+
+htmlcov/
+.coverage
+
+# Temporary files
+
+*.tmp

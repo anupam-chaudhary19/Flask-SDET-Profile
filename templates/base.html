@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>SDET Portfolio</title>
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</head>
+
+<body>
+
+<nav class="navbar">
+
+<h2 class="logo">Anupam Chaudhary</h2>
+
+<ul>
+
+<li><a href="#about">About</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+<button onclick="toggleTheme()">🌙</button>
+
+</nav>
+
+{% block content %}{% endblock %}
+
+<footer>
+
+<p>© 2026 Anupam Chaudhary | SDET Portfolio</p>
+
+</footer>
+
+</body>
+
+</html>
